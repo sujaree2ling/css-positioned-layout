@@ -1,1 +1,95 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #333333;
+  font-family: "Sarabun", sans-serif;
+}
+
 /* Start coding here */
+.chatroom {
+  width: 100%;
+  border: 2px solid #000000;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+.chatroom-header {
+  background-color: #757575;
+  padding: 10px 16px;
+}
+
+.chatroom-header h1 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.chatroom-body {
+  background-color: #ffffff;
+  height: calc(100vh - 46px);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.chat-bubble {
+  position: relative;
+  width: 220px;
+  padding: 8px 14px;
+  border-radius: 24px;
+  font-size: 18px;
+  line-height: 1.35;
+  color: #000000;
+}
+
+.chat-bubble--right {
+  align-self: flex-end;
+}
+
+.chat-bubble--left {
+  align-self: flex-start;
+}
+
+.chat-bubble--green {
+  background-color: #5ce712;
+}
+
+.chat-bubble--lightgray {
+  background-color: #ececec;
+}
+
+.chat-bubble--gray {
+  background-color: #949494;
+}
+
+.chat-bubble--tail::after {
+  content: "";
+  position: absolute;
+  top: -6px;
+  right: 2px;
+  width: 11px;
+  height: 11px;
+  background-color: #5ce712;
+  transform: rotate(45deg);
+  border-radius: 2px;
+}
+
+.chat-bubble__icon {
+  position: absolute;
+  top: -10px;
+  right: -12px;
+  font-size: 22px;
+  color: #c4c4c4;
+  line-height: 1;
+}
+
+.chat-bubble__icon i {
+  display: block;
+}
